@@ -1,4 +1,4 @@
-# Legacy Change Log for the PHP SDK for SAP Customer Data Cloud  
+# Legacy Change Log for the Python SDK for SAP Customer Data Cloud  
 
 #### For current releases of the Open Source version of this SDK see the [Releases page](https://github.com/SAP/gigya-python-sdk/releases).  
 

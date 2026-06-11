@@ -14,28 +14,28 @@ Download the zip file from: Gigya Developer Downloads
 
 The file includes the GSSDK.py and the cacert.pem files. Extract both files to the same location.
 
-[Obtain Gigya's APIKey and Secret key](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/416a660e70b21014bbc5a10ce4041860.html?locale=en-US&state=PRODUCTION&version=SHIP#loio416a660e70b21014bbc5a10ce4041860__Obtaining_Gigyas_APIKey).
+[Obtain Gigya's APIKey and Secret key](https://github.com/SAP/gigya-python-sdk/wiki#obtaining-gigyas-apikey-and-secret-key).
 
-[Import GSSDK.py library into your application](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/416a660e70b21014bbc5a10ce4041860.html?locale=en-US&state=PRODUCTION&version=SHIP#loio416a660e70b21014bbc5a10ce4041860__Importing_GDDSKpy_Library).
+[Import GSSDK.py library into your application](https://github.com/SAP/gigya-python-sdk/wiki#importing-the-gssdkpy-library-into-your-application).
 
-[Log the user in](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/416a660e70b21014bbc5a10ce4041860.html?locale=en-US&state=PRODUCTION&version=SHIP#loio416a660e70b21014bbc5a10ce4041860__Logging_User_In).
+[Log the user in](https://github.com/SAP/gigya-python-sdk/wiki#logging-the-user-in).
 
-[Use Gigya's API - Send Requests](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/416a660e70b21014bbc5a10ce4041860.html?locale=en-US&state=PRODUCTION&version=SHIP#loio416a660e70b21014bbc5a10ce4041860__Sending_A_Request).
+[Use Gigya's API - Send Requests](https://github.com/SAP/gigya-python-sdk/wiki#sending-a-request).
 
-[Optional: incorporate security measures](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/416a660e70b21014bbc5a10ce4041860.html?locale=en-US&state=PRODUCTION&version=SHIP#loio416a660e70b21014bbc5a10ce4041860__Optional_Incorporating_Security_Measures).
+[Incorporate Security Measures](https://github.com/SAP/gigya-python-sdk/wiki#incorporating-security-measures).
 
 
 # Obtaining Gigya's APIKey and Secret key  
 
-Making API calls requires an API Key and a Secret Key which are obtained from the [Site Dashboard](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com)Information published on non-SAP site page on the Gigya website. The Secret Key must be kept secret and never transmitted to an untrusted client or over insecure networks. The API Key and the Secret Key are required parameter in each request (further ahead in this document you will find guidance for [sending requests](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/416a660e70b21014bbc5a10ce4041860.html?locale=en-US&state=PRODUCTION&version=SHIP#loio416a660e70b21014bbc5a10ce4041860__Sending_A_Request)).  
+Making API calls requires an API Key and a Secret Key which are obtained from the [Site Dashboard](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com)Information published on non-SAP site page on the Gigya website. The Secret Key must be kept secret and never transmitted to an untrusted client or over insecure networks. The API Key and the Secret Key are required parameter in each request (further ahead in this document you will find guidance for [sending requests](https://github.com/SAP/gigya-python-sdk/wiki#sending-a-request)).  
 
 # Importing the GSSDK.py Library into Your Application  
 
 To get started, you'll need to import Gigya Python SDK to your application:
 
-Copy the GSSDK.py file to your Python application path.
+- Copy the GSSDK.py file to your Python application path.  
 
-Import the GSSDK.py file into your application:  
+- Import the GSSDK.py file into your application:  
 
 ```
 from GSSDK import *

@@ -3,7 +3,7 @@
 This document is a practical step-by-step guide for programmers who wish to integrate the SAP Customer Data Cloud from Gigya service into their Python application. Follow the steps [below](https://github.com/SAP/gigya-python-sdk/wiki) to get started, and use the [Library Reference](https://github.com/SAP/gigya-python-sdk/wiki/1.0-Python-Reference) while implementing.  
 
 This SDK currently supports:  
-- Python 2.7.x and 3.x  
+- Python 2.7.x  
 - Python 3.x  
 
 # Library Guide  

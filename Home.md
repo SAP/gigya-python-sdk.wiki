@@ -12,17 +12,17 @@ Follow these steps to integrate this library in your Python application:
 
 Download the zip file from: Gigya Developer Downloads
 
-The file includes the GSSDK.py and the cacert.pem files. Extract both files to the same location.
+The file includes the GSSDK.py and the cacert.pem files. Extract both files to the same location
 
-[Obtain Gigya's APIKey and Secret key](https://github.com/SAP/gigya-python-sdk/wiki#obtaining-gigyas-apikey-and-secret-key).
+[Obtain Gigya's APIKey and Secret key](https://github.com/SAP/gigya-python-sdk/wiki#obtaining-gigyas-apikey-and-secret-key)
 
-[Import GSSDK.py library into your application](https://github.com/SAP/gigya-python-sdk/wiki#importing-the-gssdkpy-library-into-your-application).
+[Import GSSDK.py library into your application](https://github.com/SAP/gigya-python-sdk/wiki#importing-the-gssdkpy-library-into-your-application)
 
-[Log the user in](https://github.com/SAP/gigya-python-sdk/wiki#logging-the-user-in).
+[Log the user in](https://github.com/SAP/gigya-python-sdk/wiki#logging-the-user-in)
 
-[Use Gigya's API - Send Requests](https://github.com/SAP/gigya-python-sdk/wiki#sending-a-request).
+[Use Gigya's API - Send Requests](https://github.com/SAP/gigya-python-sdk/wiki#sending-a-request)
 
-[Incorporate Security Measures](https://github.com/SAP/gigya-python-sdk/wiki#incorporating-security-measures).
+[Incorporate Security Measures](https://github.com/SAP/gigya-python-sdk/wiki#incorporating-security-measures)
 
 
 # Obtaining Gigya's APIKey and Secret key  
